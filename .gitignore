@@ -18,8 +18,10 @@ style.md
 node_modules
 dist
 dist-ssr
+dist-server
 *.local
 skills
+.env
 
 # Editor directories and files
 settings.local.json
